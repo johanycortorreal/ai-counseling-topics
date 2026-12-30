@@ -1,0 +1,158 @@
+{
+ "community_and_social_service": {
+  "2026-08-01": {
+   "collaboration_bucket_augmentation_pct": 60.15,
+   "pct": 2.12,
+   "use_case_coursework_pct": 1.6,
+   "use_case_personal_pct": 88.59,
+   "use_case_work_pct": 9.81
+  },
+  "2026-09-01": {
+   "collaboration_bucket_augmentation_pct": 62.68,
+   "pct": 1.9,
+   "use_case_coursework_pct": 2.62,
+   "use_case_personal_pct": 86.99,
+   "use_case_work_pct": 10.39
+  },
+  "2026-10-01": {
+   "collaboration_bucket_augmentation_pct": 65.17,
+   "pct": 1.53,
+   "use_case_coursework_pct": 3.18,
+   "use_case_personal_pct": 85.65,
+   "use_case_work_pct": 11.17
+  }
+ },
+ "mental_health_counselors": {
+  "2026-08-01": {
+   "collaboration_bucket_augmentation_pct": 59.59,
+   "pct": 0.3,
+   "use_case_coursework_pct": 1.54,
+   "use_case_personal_pct": 87.96,
+   "use_case_work_pct": 10.42
+  },
+  "2026-09-01": {
+   "collaboration_bucket_augmentation_pct": 62.42,
+   "pct": 0.24,
+   "use_case_coursework_pct": 2.41,
+   "use_case_personal_pct": 85.95,
+   "use_case_work_pct": 11.64
+  },
+  "2026-10-01": {
+   "collaboration_bucket_augmentation_pct": 64.55,
+   "pct": 0.19,
+   "use_case_coursework_pct": 3.39,
+   "use_case_personal_pct": 82.9,
+   "use_case_work_pct": 13.71
+  }
+ },
+ "all_topics": {
+  "2026-08-01": {
+   "collaboration_bucket_augmentation_pct": 49.05,
+   "use_case_coursework_pct": 9.77,
+   "use_case_personal_pct": 43.81,
+   "use_case_work_pct": 46.42
+  },
+  "2026-09-01": {
+   "collaboration_bucket_augmentation_pct": 51.23,
+   "use_case_coursework_pct": 14.75,
+   "use_case_personal_pct": 40.09,
+   "use_case_work_pct": 45.16
+  },
+  "2026-10-01": {
+   "collaboration_bucket_augmentation_pct": 49.16,
+   "use_case_coursework_pct": 15.87,
+   "use_case_personal_pct": 36.88,
+   "use_case_work_pct": 47.25
+  }
+ },
+ "augmentation_ranking_october": [
+  [
+   "Community and Social Service",
+   65.17
+  ],
+  [
+   "Healthcare Practitioners and Technical",
+   62.88
+  ],
+  [
+   "Legal",
+   62.48
+  ],
+  [
+   "Healthcare Support",
+   61.34
+  ],
+  [
+   "Arts, Design, Entertainment, Sports, and Media",
+   60.54
+  ],
+  [
+   "Educational Instruction and Library",
+   56.67
+  ],
+  [
+   "Sales and Related",
+   56.47
+  ],
+  [
+   "Life, Physical, and Social Science",
+   55.29
+  ],
+  [
+   "Business and Financial Operations",
+   54.15
+  ],
+  [
+   "Architecture and Engineering",
+   52.94
+  ],
+  [
+   "Management",
+   52.41
+  ],
+  [
+   "Food Preparation and Serving Related",
+   52.37
+  ],
+  [
+   "Building and Grounds Cleaning and Maintenance",
+   49.64
+  ],
+  [
+   "Transportation and Material Moving",
+   46.97
+  ],
+  [
+   "Personal Care and Service",
+   43.31
+  ],
+  [
+   "Office and Administrative Support",
+   40.35
+  ],
+  [
+   "Construction and Extraction",
+   39.16
+  ],
+  [
+   "Production",
+   35.61
+  ],
+  [
+   "Computer and Mathematical",
+   34.77
+  ],
+  [
+   "Installation, Maintenance, and Repair",
+   27.53
+  ],
+  [
+   "Farming, Fishing, and Forestry",
+   26.45
+  ],
+  [
+   "Protective Service",
+   26.34
+  ]
+ ]
+}
