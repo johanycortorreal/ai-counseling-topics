@@ -55,4 +55,7 @@ This is my experience and opinion, not a result of the data.
 | `python/` | Reads the file, keeps the figures used here and draws the chart |
 | `data/` | The published percentages used here, with no conversations |
 
+## How to cite this
+Cortorreal, J. (2026). *People bring counseling topics to AI for themselves, rarely for work* (Version 1.0.0) [Independent data analysis]. Zenodo. https://doi.org/10.5281/zenodo.25811892
+
 By Johany Cortorreal. I used AI (Claude) as a tool for the code, analysis and drafting. I reviewed the results and I am responsible for them. Claude is made by Anthropic, the source of this data.
