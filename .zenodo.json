@@ -1,0 +1,24 @@
+{
+  "title": "People bring counseling topics to AI for themselves, rarely for work",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "<p>In October 2026, 86% of Claude conversations on community and social service topics were personal and 11% were for work. Across all topics, 47% were for work. The data describe the topic of each conversation, not the job of the person typing.</p><p>Source data: Anthropic Economic Index (release-2026-10, v1.0), CC BY.</p><p>Independent data analysis. It has not been peer reviewed. It describes one AI product and does not explain why people use it this way.</p><p>Prepared with the help of AI (Claude). Claude is made by Anthropic, the source of this data.</p>",
+  "creators": [
+    {
+      "name": "Cortorreal, Johany",
+      "orcid": "0009-0002-8285-8408"
+    }
+  ],
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "artificial intelligence",
+    "counseling",
+    "mental health",
+    "social services",
+    "Anthropic Economic Index",
+    "AI adoption"
+  ]
+}

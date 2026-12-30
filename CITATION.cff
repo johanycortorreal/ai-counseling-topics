@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below."
+title: "People bring counseling topics to AI for themselves, rarely for work"
+type: dataset
+authors:
+  - family-names: Cortorreal
+    given-names: Johany
+    orcid: "https://orcid.org/0009-0002-8285-8408"
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/johanycortorreal/ai-counseling-topics"
