@@ -45,4 +45,4 @@ It does not say that. The occupation is assigned from the topic of the conversat
 | `python/` | Reads the file, keeps the figures used here and draws the chart |
 | `data/` | The published percentages used here, with no conversations |
 
-By Johany Cortorreal. Prepared with the help of AI (Claude), which is made by Anthropic, the source of this data.
+By Johany Cortorreal. I used AI (Claude) as a tool for the code, analysis and drafting. I am responsible for this work. Claude is made by Anthropic, the source of this data.
